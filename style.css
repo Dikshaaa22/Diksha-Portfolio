@@ -3831,3 +3831,42 @@ h1 {
     object-position: center;
     display: block;
 }
+
+/* MOBILE GAME RESTRICTION */
+
+.mobile-game-message {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .mobile-game-message {
+        display: flex;
+        position: absolute;
+        inset: 0;
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+        padding: 25px;
+        background: #10121c;
+        text-align: center;
+    }
+
+    .mobile-game-card {
+        max-width: 400px;
+        padding: 30px 20px;
+        border-radius: 20px;
+        background: #1b1e2d;
+        color: white;
+        border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .mobile-game-card h2 {
+        margin-bottom: 18px;
+    }
+
+    .mobile-game-card p {
+        color: #b8bdce;
+        line-height: 1.7;
+    }
+}
